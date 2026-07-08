@@ -1,0 +1,36 @@
+:root {
+  --bg: #12181f;
+  --panel: #1b2430;
+  --panel-line: #2b3646;
+  --paper: #f3efe6;
+  --paper-dim: #9aa4b4;
+  --amber: #ffb648;
+  --green: #7fd8a0;
+  --rose: #ff8b7a;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  background-image: radial-gradient(circle at 50% -10%, rgba(255, 182, 72, 0.08), transparent 55%);
+  color: var(--paper);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--amber); color: var(--bg); }
+button { font-family: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
